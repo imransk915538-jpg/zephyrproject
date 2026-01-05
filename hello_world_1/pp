@@ -1,0 +1,29 @@
+
+
+/{
+chosen{
+   zephyr,sram=&ddr1;
+   zephyr,console=&uart6;
+		zephyr,shell-uart = &uart6; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:21 */
+uart6
+{
+   status="okay";
+   pinctrl-0 = < &uart6_rx_default &uart6_tx_default>;
+    pinctrl-names = "default";
+   label= "MAIN_UART6";
+
+};
+pinctrl {
+        uart6_rx_default: uart6_rx_default {
+                /* (W26) MCASP0_AFSR.UART1_RXD */
+                pinmux = <K3_PINMUX(0x09C, PIN_INPUT, MUX_MODE_3)>;
+        };
+
+        uart6_tx_default: uart6_tx_default {
+                /* (A26) MCASP0_ACLKR.UART1_TXD */
+                pinmux = <K3_PINMUX(0x0198, PIN_OUTPUT, MUX_MODE_3)>;
+        };
+};
+
+};
+};
