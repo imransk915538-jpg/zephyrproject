@@ -1,0 +1,9 @@
+/ {
+    chosen {
+        /* Shared memory reserved for IPC between A53 and R5F */
+zephyr,sram = &ddr1; 
+        zephyr,ipc_shm = &ddr0;
+    };
+
+};
+

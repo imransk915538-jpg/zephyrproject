@@ -1,0 +1,17 @@
+/ {
+    chosen {
+        zephyr,console = &cdc_acm_uart0;
+    };
+};
+&usbd{
+    cdc_acm_uart0: usb_cdc_acm {
+        compatible = "zephyr,cdc-acm-uart";
+        label = "CDC_ACM_0";
+    };
+};
+
+&spi0 {
+    status = "okay";  /* Enable SPI0 */
+    cs-gpios = <&gpio0 5 GPIO_ACTIVE_LOW>; /* Chip Select (CS) on GPIO5 */
+
+};

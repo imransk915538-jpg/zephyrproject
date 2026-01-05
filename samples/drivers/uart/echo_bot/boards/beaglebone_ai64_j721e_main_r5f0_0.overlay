@@ -1,0 +1,11 @@
+/
+{
+   chosen
+    {
+        zephyr,console=&uart2;
+    };
+};
+&uart2
+{
+   status="okay";
+};

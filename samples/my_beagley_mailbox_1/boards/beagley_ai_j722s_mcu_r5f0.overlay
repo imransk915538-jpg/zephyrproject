@@ -1,0 +1,7 @@
+
+&mcu_uart0
+{
+   status="okay";
+   label= "MCU_UART0";
+   
+};

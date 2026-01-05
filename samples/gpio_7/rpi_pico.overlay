@@ -1,0 +1,9 @@
+&gpio0 {
+    status = "okay";
+
+    my_gpio: gpio_25 {
+        gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;
+        label = "User LED";
+    };
+};
+

@@ -1,0 +1,14 @@
+/ {
+    chosen {
+        zephyr,console = &null;
+        zephyr,shell-uart = &null;
+        zephyr,uart-mcumgr = &null;
+    };
+};
+
+&mcu_uart0
+{
+   status="okay";
+   label= "MCU_UART0";
+   
+};

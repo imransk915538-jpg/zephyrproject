@@ -1,0 +1,30 @@
+/ {
+    mailbox0_cluster3: mailbox@29030000 {
+        compatible = "ti,omap-mailbox";
+        reg = <0x29030000 0x200>;
+        #mbox-cells = <1>;
+        #address-cells = <1>;   /* child nodes unit address */
+        #size-cells = <0>;      /* no size for child nodes */
+        interrupts = <0 98 0 0>;
+        interrupt-parent = <&vim>;
+        usr-id = <0>;           /* REQUIRED by the binding */
+        status = "okay";
+
+        /* RX and TX nodes with matching unit addresses */
+        mbox_main_r5_0: mbox-main-r5-0@0 {
+            reg = <0>;  /* RX channel index */
+        };
+
+        mbox_main_r5_0_tx: mbox-main-r5-0-tx@1 {
+            reg = <1>;  /* TX channel index */
+        };
+    };
+
+    mbox_consumer {
+        compatible = "vnd,mbox-consumer";
+        mboxes = <&mailbox0_cluster3 &mbox_main_r5_0_tx>,
+                 <&mailbox0_cluster3 &mbox_main_r5_0>;
+        mbox-names = "tx", "rx";
+    };
+};
+

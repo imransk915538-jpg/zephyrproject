@@ -1,0 +1,18 @@
+/ {
+    chosen {
+        /* Shared memory reserved for IPC between A53 and R5F */
+        zephyr,ipc_shm = &ddr0;
+    };
+/*mbox_r5f0: mailbox@29030000 {
+    compatible = "ti,omap-mailbox";
+    reg = <0x0029030000 0x200>;   /* MAILBOX0_REGS2 */
+    #mbox-cells = <1>;
+usr-id = <0>;                 /* Add this line */
+    interrupt-parent = <&vim>;
+    interrupts = <0 58 4 0>;      /* Example IRQ, must match DTS */
+    status = "okay";
+};
+*/
+
+};
+

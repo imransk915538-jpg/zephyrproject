@@ -1,0 +1,189 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:129 (project)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      The target system is: Generic - 4.3.0 - arm
+      The host system is: Linux - 5.15.167.4-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:129 (project)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      /opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld: /opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/lib/libc.a(lib_a-exit.o): in function `exit':
+      exit.c:(.text.exit+0x34): undefined reference to `_exit'
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:129 (project)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        /home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/3.31.4/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:129 (project)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      /opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld: /opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/lib/libc.a(lib_a-exit.o): in function `exit':
+      exit.c:(.text.exit+0x34): undefined reference to `_exit'
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:129 (project)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-g++ 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/3.31.4/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:1237 (message)"
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CMakeDetermineASMCompiler.cmake:135 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/kernel.cmake:135 (enable_language)"
+      - "/home/imran/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:140 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/imran/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)"
+      - "CMakeLists.txt:4 (find_package)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-zephyr-eabi-gcc (Zephyr SDK 0.16.4) 12.2.0
+      Copyright (C) 2022 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CheckIncludeFiles.cmake:141 (try_compile)"
+      - "/home/imran/zephyrproject/modules/hal/libmetal/libmetal/cmake/depends.cmake:33 (check_include_files)"
+      - "/home/imran/zephyrproject/modules/hal/libmetal/libmetal/CMakeLists.txt:17 (include)"
+    checks:
+      - "Looking for include file stdatomic.h"
+    directories:
+      source: "/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-SVCYSe"
+      binary: "/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-SVCYSe"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/imran/zephyrproject/zephyr/cmake/modules;/home/imran/zephyrproject/modules/hal/libmetal/libmetal/cmake;/home/imran/zephyrproject/modules/hal/libmetal/libmetal/cmake/modules;/home/imran/zephyrproject/modules/hal/libmetal/libmetal/cmake/platforms"
+    buildResult:
+      variable: "HAVE_STDATOMIC_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-SVCYSe'
+        
+        Run Build Command(s): /usr/bin/ninja -v cmTC_069f3
+        [1/2] /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc   -c -o CMakeFiles/cmTC_069f3.dir/HAVE_STDATOMIC_H.c.obj -c /home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-SVCYSe/HAVE_STDATOMIC_H.c
+        [2/2] : && /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -c  CMakeFiles/cmTC_069f3.dir/HAVE_STDATOMIC_H.c.obj -o cmTC_069f3   && :
+        arm-zephyr-eabi-gcc: warning: CMakeFiles/cmTC_069f3.dir/HAVE_STDATOMIC_H.c.obj: linker input file unused because linking not done
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/imran/.local/lib/python3.10/site-packages/cmake/data/share/cmake-3.31/Modules/CheckIncludeFiles.cmake:141 (try_compile)"
+      - "/home/imran/zephyrproject/modules/lib/open-amp/open-amp/cmake/depends.cmake:19 (check_include_files)"
+      - "/home/imran/zephyrproject/modules/lib/open-amp/open-amp/CMakeLists.txt:18 (include)"
+    checks:
+      - "Looking for include file fcntl.h"
+    directories:
+      source: "/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-AEirkn"
+      binary: "/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-AEirkn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/imran/zephyrproject/zephyr/cmake/modules;/home/imran/zephyrproject/modules/lib/open-amp/open-amp/cmake;/home/imran/zephyrproject/modules/lib/open-amp/open-amp/cmake/modules;/home/imran/zephyrproject/modules/lib/open-amp/open-amp/cmake/platforms"
+    buildResult:
+      variable: "HAVE_FCNTL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-AEirkn'
+        
+        Run Build Command(s): /usr/bin/ninja -v cmTC_a1c6d
+        [1/2] /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc   -Wall -Wextra -c -o CMakeFiles/cmTC_a1c6d.dir/HAVE_FCNTL_H.c.obj -c /home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_3/build/CMakeFiles/CMakeScratch/TryCompile-AEirkn/HAVE_FCNTL_H.c
+        [2/2] : && /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Wall -Wextra -c  CMakeFiles/cmTC_a1c6d.dir/HAVE_FCNTL_H.c.obj -o cmTC_a1c6d   && :
+        arm-zephyr-eabi-gcc: warning: CMakeFiles/cmTC_a1c6d.dir/HAVE_FCNTL_H.c.obj: linker input file unused because linking not done
+        
+      exitCode: 0
+...

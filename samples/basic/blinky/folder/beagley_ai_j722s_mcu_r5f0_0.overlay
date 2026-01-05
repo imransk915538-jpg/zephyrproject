@@ -1,0 +1,26 @@
+&gpio1 {
+    status = "okay";
+};
+
+/ {
+    leds {
+        compatible = "gpio-leds";
+
+        led0: led_0 {
+            gpios = <&gpio1 14 GPIO_ACTIVE_HIGH>;
+            label = "R5F_LED0";
+        };
+    };
+};
+
+&pinctrl {
+    gpio14_default: gpio14_default {
+        pinmux = <K3_PINMUX(0x01b0, PIN_OUTPUT, MUX_MODE_7)>; /* GPIO1_14 */
+    };
+};
+
+&led0 {
+    pinctrl-names = "default";
+    pinctrl-0 = <&gpio14_default>;
+};
+

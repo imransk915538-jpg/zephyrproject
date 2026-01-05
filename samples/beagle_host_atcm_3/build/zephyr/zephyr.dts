@@ -1,0 +1,272 @@
+/dts-v1/;
+
+/* node '/' defined in zephyr/dts/common/skeleton.dtsi:9 */
+/ {
+	#address-cells = < 0x1 >;             /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:17 */
+	#size-cells = < 0x1 >;                /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:18 */
+	model = "BeagleBoard.org BeagleY-AI"; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:15 */
+	compatible = "beagle,beagley-ai";     /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:16 */
+
+	/* node '/chosen' defined in zephyr/dts/common/skeleton.dtsi:13 */
+	chosen {
+		zephyr,sram = &atcm;          /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:19 */
+		zephyr,ipc = &ipc0;           /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:22 */
+		zephyr,ipc_shm = &ddr0;       /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:23 */
+		zephyr,bt-hci = &bt_hci_uart; /* in zephyr/samples/beagle_host_atcm_3/app.overlay:3 */
+		zephyr,console = < 0x0 >;     /* in zephyr/samples/beagle_host_atcm_3/app.overlay:4 */
+		zephyr,shell-uart = < 0x0 >;  /* in zephyr/samples/beagle_host_atcm_3/app.overlay:5 */
+	};
+
+	/* node '/aliases' defined in zephyr/dts/common/skeleton.dtsi:15 */
+	aliases {
+	};
+
+	/* node '/soc' defined in zephyr/dts/arm/armv7-r.dtsi:10 */
+	soc {
+		#address-cells = < 0x1 >;  /* in zephyr/dts/arm/armv7-r.dtsi:11 */
+		#size-cells = < 0x1 >;     /* in zephyr/dts/arm/armv7-r.dtsi:12 */
+		compatible = "simple-bus"; /* in zephyr/dts/arm/armv7-r.dtsi:13 */
+		ranges;                    /* in zephyr/dts/arm/armv7-r.dtsi:14 */
+	};
+
+	/* node '/gpio@4201000' defined in zephyr/dts/arm/ti/j722s_mcu.dtsi:16 */
+	mcu_gpio0: gpio@4201000 {
+		compatible = "ti,davinci-gpio"; /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:17 */
+		reg = < 0x4201000 0x100 >;      /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:18 */
+		gpio-controller;                /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:19 */
+		#gpio-cells = < 0x2 >;          /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:20 */
+		ngpios = < 0x18 >;              /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:21 */
+		status = "disabled";            /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:22 */
+	};
+
+	/* node '/uart@4a00000' defined in zephyr/dts/arm/ti/j722s_mcu.dtsi:25 */
+	mcu_uart0: uart@4a00000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:26 */
+		reg = < 0x4a00000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:27 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:28 */
+		interrupts = < 0x0 0xd9 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:29 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:30 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:31 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:32 */
+	};
+
+	/* node '/pinctrl@f4000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:16 */
+	pinctrl: pinctrl@f4000 {
+		compatible = "ti,k3-pinctrl"; /* in zephyr/dts/arm/ti/j722s_main.dtsi:17 */
+		reg = < 0xf4000 0x2b0 >;      /* in zephyr/dts/arm/ti/j722s_main.dtsi:18 */
+		status = "okay";              /* in zephyr/dts/arm/ti/j722s_main.dtsi:19 */
+
+		/* node '/pinctrl@f4000/uart1_rx_default' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0-pinctrl.dtsi:11 */
+		uart1_rx_default: uart1_rx_default {
+			pinmux = < 0x1ac 0x50002 >; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0-pinctrl.dtsi:13 */
+			phandle = < 0x3 >;          /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:58 */
+		};
+
+		/* node '/pinctrl@f4000/uart1_tx_default' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0-pinctrl.dtsi:16 */
+		uart1_tx_default: uart1_tx_default {
+			pinmux = < 0x1b0 0x10002 >; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0-pinctrl.dtsi:18 */
+			phandle = < 0x2 >;          /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:58 */
+		};
+	};
+
+	/* node '/gpio@600000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:22 */
+	gpio0: gpio@600000 {
+		compatible = "ti,davinci-gpio"; /* in zephyr/dts/arm/ti/j722s_main.dtsi:23 */
+		reg = < 0x600000 0x100 >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:24 */
+		gpio-controller;                /* in zephyr/dts/arm/ti/j722s_main.dtsi:25 */
+		#gpio-cells = < 0x2 >;          /* in zephyr/dts/arm/ti/j722s_main.dtsi:26 */
+		ngpios = < 0x5c >;              /* in zephyr/dts/arm/ti/j722s_main.dtsi:27 */
+		status = "disabled";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:28 */
+	};
+
+	/* node '/gpio@601000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:31 */
+	gpio1: gpio@601000 {
+		compatible = "ti,davinci-gpio"; /* in zephyr/dts/arm/ti/j722s_main.dtsi:32 */
+		reg = < 0x601000 0x100 >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:33 */
+		gpio-controller;                /* in zephyr/dts/arm/ti/j722s_main.dtsi:34 */
+		#gpio-cells = < 0x2 >;          /* in zephyr/dts/arm/ti/j722s_main.dtsi:35 */
+		ngpios = < 0x34 >;              /* in zephyr/dts/arm/ti/j722s_main.dtsi:36 */
+		status = "disabled";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:37 */
+	};
+
+	/* node '/uart@2800000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:40 */
+	uart0: uart@2800000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:41 */
+		reg = < 0x2800000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:42 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:43 */
+		interrupts = < 0x0 0xd2 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:44 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:45 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:46 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:47 */
+	};
+
+	/* node '/uart@2810000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:50 */
+	uart1: uart@2810000 {
+		compatible = "ns16550";                              /* in zephyr/dts/arm/ti/j722s_main.dtsi:51 */
+		reg = < 0x2810000 0x100 >;                           /* in zephyr/dts/arm/ti/j722s_main.dtsi:52 */
+		clock-frequency = < 0x2dc6c00 >;                     /* in zephyr/dts/arm/ti/j722s_main.dtsi:53 */
+		interrupts = < 0x0 0xd3 0x2 0xf >;                   /* in zephyr/dts/arm/ti/j722s_main.dtsi:54 */
+		interrupt-parent = < &vim >;                         /* in zephyr/dts/arm/ti/j722s_main.dtsi:55 */
+		reg-shift = < 0x2 >;                                 /* in zephyr/dts/arm/ti/j722s_main.dtsi:56 */
+		pinctrl-0 = < &uart1_tx_default &uart1_rx_default >; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:58 */
+		pinctrl-names = "default";                           /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:59 */
+		status = "okay";                                     /* in zephyr/samples/beagle_host_atcm_3/app.overlay:12 */
+		current-speed = < 0x1c200 >;                         /* in zephyr/samples/beagle_host_atcm_3/app.overlay:13 */
+
+		/* node '/uart@2810000/bt_hci_uart' defined in zephyr/samples/beagle_host_atcm_3/app.overlay:14 */
+		bt_hci_uart: bt_hci_uart {
+			compatible = "zephyr,bt-hci-uart"; /* in zephyr/samples/beagle_host_atcm_3/app.overlay:15 */
+			status = "okay";                   /* in zephyr/samples/beagle_host_atcm_3/app.overlay:16 */
+		};
+	};
+
+	/* node '/uart@2820000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:60 */
+	uart2: uart@2820000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:61 */
+		reg = < 0x2820000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:62 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:63 */
+		interrupts = < 0x0 0xd4 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:64 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:65 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:66 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:67 */
+	};
+
+	/* node '/uart@2830000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:70 */
+	uart3: uart@2830000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:71 */
+		reg = < 0x2830000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:72 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:73 */
+		interrupts = < 0x0 0xd5 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:74 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:75 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:76 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:77 */
+	};
+
+	/* node '/uart@2840000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:80 */
+	uart4: uart@2840000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:81 */
+		reg = < 0x2840000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:82 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:83 */
+		interrupts = < 0x0 0xd6 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:84 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:85 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:86 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:87 */
+	};
+
+	/* node '/uart@2850000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:90 */
+	uart5: uart@2850000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:91 */
+		reg = < 0x2850000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:92 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:93 */
+		interrupts = < 0x0 0xd7 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:94 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:95 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:96 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:97 */
+	};
+
+	/* node '/uart@2860000' defined in zephyr/dts/arm/ti/j722s_main.dtsi:100 */
+	uart6: uart@2860000 {
+		compatible = "ns16550";            /* in zephyr/dts/arm/ti/j722s_main.dtsi:101 */
+		reg = < 0x2860000 0x100 >;         /* in zephyr/dts/arm/ti/j722s_main.dtsi:102 */
+		clock-frequency = < 0x2dc6c00 >;   /* in zephyr/dts/arm/ti/j722s_main.dtsi:103 */
+		interrupts = < 0x0 0xd8 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main.dtsi:104 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main.dtsi:105 */
+		reg-shift = < 0x2 >;               /* in zephyr/dts/arm/ti/j722s_main.dtsi:106 */
+		status = "disabled";               /* in zephyr/dts/arm/ti/j722s_main.dtsi:107 */
+	};
+
+	/* node '/cpus' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:20 */
+	cpus {
+		#address-cells = < 0x1 >; /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:21 */
+		#size-cells = < 0x0 >;    /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:22 */
+
+		/* node '/cpus/cpu@0' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:24 */
+		cpu0: cpu@0 {
+			device_type = "cpu";          /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:25 */
+			compatible = "arm,cortex-r5"; /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:26 */
+			reg = < 0x0 >;                /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:27 */
+			status = "okay";              /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:28 */
+		};
+	};
+
+	/* node '/memory@0' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:31 */
+	atcm: memory@0 {
+		device_type = "memory";              /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:32 */
+		compatible = "zephyr,memory-region",
+		             "mmio-sram";            /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:33 */
+		reg = < 0x0 0x8000 >;                /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:34 */
+		zephyr,memory-region = "ATCM";       /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:35 */
+	};
+
+	/* node '/memory@41010000' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:38 */
+	btcm: memory@41010000 {
+		device_type = "memory";              /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:39 */
+		compatible = "zephyr,memory-region",
+		             "mmio-sram";            /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:40 */
+		reg = < 0x41010000 0x8000 >;         /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:41 */
+		zephyr,memory-region = "BTCM";       /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:42 */
+	};
+
+	/* node '/interrupt-controller@2fff0000' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:45 */
+	vim: interrupt-controller@2fff0000 {
+		#address-cells = < 0x1 >;    /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:46 */
+		compatible = "ti,vim";       /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:47 */
+		reg = < 0x2fff0000 0x2800 >; /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:48 */
+		interrupt-controller;        /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:49 */
+		#interrupt-cells = < 0x4 >;  /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:50 */
+		status = "okay";             /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:51 */
+		phandle = < 0x1 >;           /* in zephyr/dts/arm/ti/j722s_mcu.dtsi:30 */
+	};
+
+	/* node '/timer@2470000' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:54 */
+	systick_timer: timer@2470000 {
+		compatible = "ti,am654-timer";     /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:55 */
+		reg = < 0x2470000 0x70 >;          /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:56 */
+		interrupts = < 0x0 0x23 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:57 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:58 */
+		status = "okay";                   /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:64 */
+	};
+
+	/* node '/mailbox@29030000' defined in zephyr/dts/arm/ti/j722s_main_r5.dtsi:62 */
+	mbox3: mailbox@29030000 {
+		compatible = "ti,omap-mailbox";    /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:63 */
+		reg = < 0x29030000 0x200 >;        /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:64 */
+		interrupts = < 0x0 0x74 0x2 0xf >; /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:65 */
+		interrupt-parent = < &vim >;       /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:66 */
+		usr-id = < 0x3 >;                  /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:67 */
+		#mbox-cells = < 0x1 >;             /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:68 */
+		status = "okay";                   /* in zephyr/dts/arm/ti/j722s_main_r5.dtsi:69 */
+		phandle = < 0x4 >;                 /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:51 */
+	};
+
+	/* node '/memory@a2000000' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:32 */
+	ddr0: memory@a2000000 {
+		compatible = "mmio-sram";      /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:33 */
+		reg = < 0xa2000000 0x100000 >; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:34 */
+	};
+
+	/* node '/memory@a2100000' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:37 */
+	rsc_table: memory@a2100000 {
+		compatible = "zephyr,memory-region",
+		             "mmio-sram";            /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:38 */
+		reg = < 0xa2100000 0x100000 >;       /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:39 */
+		zephyr,memory-region = "RSC_TABLE";  /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:40 */
+	};
+
+	/* node '/memory@a2200000' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:43 */
+	ddr1: memory@a2200000 {
+		compatible = "zephyr,memory-region",
+		             "mmio-sram";            /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:44 */
+		reg = < 0xa2200000 0xe00000 >;       /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:45 */
+		zephyr,memory-region = "DRAM";       /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:46 */
+	};
+
+	/* node '/ipc' defined in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:49 */
+	ipc0: ipc {
+		compatible = "zephyr,mbox-ipm"; /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:50 */
+		mboxes = < &mbox3 0x0 >,
+		         < &mbox3 0x1 >;        /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:51 */
+		mbox-names = "tx",
+		             "rx";              /* in zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts:52 */
+	};
+};

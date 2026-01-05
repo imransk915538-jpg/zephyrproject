@@ -1,0 +1,32 @@
+/ {
+    chosen {
+        zephyr,console = &cdc_acm_uart0;
+    };
+};
+
+&usbd {
+    cdc_acm_uart0: usb_cdc_acm {
+        compatible = "zephyr,cdc-acm-uart";
+        label = "CDC_ACM_0";
+    };
+};
+
+&pinctrl {
+    spi1_default: spi1_default {
+        group1 {
+            pinmux = <11>, <9>, <10>;
+        };
+        group2 {
+            pinmux = <8>;
+            input-enable;
+        };
+    };
+};
+
+&spi1 {
+    status = "okay";
+    pinctrl-0 = <&spi1_default>;
+    pinctrl-names = "default";
+    label = "spi1";
+};
+

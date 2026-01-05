@@ -1,0 +1,13 @@
+&pinctrl
+{
+   mcu_gpio0_10_default: mcu_gpio0_10
+{
+   pinmux = <K3_PINMUX(0x000c, PIN_OUTPUT, MUX_MODE_7)>;
+};
+};
+&mcu_gpio0
+{
+   status="okay";
+   pinctrl-0=<&mcu_gpio0_10_default>;
+   pinctrl-names="default";
+};

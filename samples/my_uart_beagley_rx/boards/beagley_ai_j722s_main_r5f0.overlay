@@ -1,0 +1,6 @@
+&uart1
+{
+   status="okay";
+   label= "MAIN_UART1";
+   
+};

@@ -1,0 +1,61 @@
+cmake:
+  application:
+    configuration-dir: '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp'
+    source-dir: '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp'
+  board:
+    name: 'beagley_ai'
+    path:
+     - '/home/imran/zephyrproject/zephyr/boards/beagle/beagley_ai'
+    qualifiers: 'j722s/main_r5f0_0'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/imran/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/imran/zephyrproject/zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0.dts'
+     - '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp/app.overlay'
+    include-dirs:
+     - '/home/imran/zephyrproject/modules/hal/ambiq/dts'
+     - '/home/imran/zephyrproject/modules/hal/atmel/include'
+     - '/home/imran/zephyrproject/modules/hal/bouffalolab/include'
+     - '/home/imran/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/home/imran/zephyrproject/modules/hal/gigadevice/include'
+     - '/home/imran/zephyrproject/modules/hal/microchip/include'
+     - '/home/imran/zephyrproject/modules/hal/microchip/dts'
+     - '/home/imran/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/imran/zephyrproject/modules/hal/nxp/dts'
+     - '/home/imran/zephyrproject/modules/hal/stm32/dts'
+     - '/home/imran/zephyrproject/modules/hal/ti/dts'
+     - '/home/imran/zephyrproject/zephyr/include'
+     - '/home/imran/zephyrproject/zephyr/include/zephyr'
+     - '/home/imran/zephyrproject/zephyr/dts/common'
+     - '/home/imran/zephyrproject/zephyr/dts/vendor'
+     - '/home/imran/zephyrproject/zephyr/dts/rx'
+     - '/home/imran/zephyrproject/zephyr/dts/x86'
+     - '/home/imran/zephyrproject/zephyr/dts/xtensa'
+     - '/home/imran/zephyrproject/zephyr/dts/sparc'
+     - '/home/imran/zephyrproject/zephyr/dts/riscv'
+     - '/home/imran/zephyrproject/zephyr/dts/posix'
+     - '/home/imran/zephyrproject/zephyr/dts/arm64'
+     - '/home/imran/zephyrproject/zephyr/dts/arm'
+     - '/home/imran/zephyrproject/zephyr/dts/arc'
+     - '/home/imran/zephyrproject/zephyr/dts'
+    user-files:
+     - '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp/app.overlay'
+  kconfig:
+    files:
+     - '/home/imran/zephyrproject/zephyr/boards/beagle/beagley_ai/beagley_ai_j722s_main_r5f0_0_defconfig'
+     - '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp/prj.conf'
+    user-files:
+     - '/home/imran/zephyrproject/zephyr/samples/beagle_host_atcm_smp/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/opt/zephyr-sdk'
+  zephyr:
+    version: '4.3.0-rc1'
+    zephyr-base: '/home/imran/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/imran/.local/bin/west build -p always -b beagley_ai/j722s/main_r5f0_0'
+  topdir: '/home/imran/zephyrproject'
+  version: '1.3.0'

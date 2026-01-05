@@ -1,0 +1,16 @@
+/ 
+{
+  leds  
+  {
+    leda: led_0 
+     {
+        gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>; /* Port 0, Pin 1, Active High */
+        label = "User LED";
+        status="okay";
+     };
+   };
+};
+&gpio0
+{
+status="okay";
+};

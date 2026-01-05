@@ -1,0 +1,20 @@
+/* beagley_ai_j722s_main_r5f0_0.overlay */
+
+/* Enable GPIO controller 1 */
+&gpio1 {
+    status = "okay";
+ pinctrl-0 = < &gpio1_12_default &gpio1_8_default>;
+    pinctrl-names = "default";
+};
+
+/* Pinmux configuration for GPIO1_14 and GPIO1_12 */
+&pinctrl {
+
+    gpio1_12_default: gpio1_12_default {
+        pinmux = <K3_PINMUX(0x1A8, PIN_OUTPUT, MUX_MODE_7)>; /* GPIO1_12 as output */
+    };
+    gpio1_8_default: gpio1_8_default {
+        pinmux = <K3_PINMUX(0x198, PIN_OUTPUT, MUX_MODE_7)>; /* GPIO1_12 as output */
+    };
+};
+

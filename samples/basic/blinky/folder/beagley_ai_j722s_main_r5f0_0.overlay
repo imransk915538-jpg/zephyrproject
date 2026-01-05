@@ -1,0 +1,28 @@
+&gpio1 {
+    status = "okay";
+};
+
+/ {
+    aliases {
+        led0 = &led0;
+    };
+
+    leds {
+        compatible = "gpio-leds";
+
+        led0: led_0 {
+            gpios = <&gpio1 14 0>; /* 1 = active high */
+            label = "R5F_LED0";
+        };
+    };
+};
+
+/* Pinmux configuration for GPIO1_14 */
+&pinctrl {
+    gpio1_pins: gpio1_pins {
+        pinmux = <
+            0x01b0 PIN_OUTPUT MUX_MODE_7 /* GPIO1_14 */
+        >;
+    };
+};
+

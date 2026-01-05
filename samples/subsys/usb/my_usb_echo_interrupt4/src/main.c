@@ -1,0 +1,58 @@
+#include <zephyr/kernel.h>
+#include <zephyr/sys/printk.h>
+#include <zephyr/drivers/uart.h>
+#include <zephyr/usb/usb_device.h>
+
+const struct device *usb_uart_dev;
+const struct device *hw_uart_dev;
+void isr_handler(const struct device *dev, void *user_data)
+{
+    uint8_t data[]="hello";
+    uart_irq_update(usb_uart_dev);
+    if(uart_irq_tx_ready(usb_uart_dev))
+    {
+	uart_fifo_fill(usb_uart_dev,data,sizeof(data));
+//	printk("charecter  recived %c\n",c);
+	uart_irq_tx_disable(usb_uart_dev);
+    }
+
+}
+
+int main(void)
+{
+
+    int ret;
+    /* Get device bindings */
+    usb_uart_dev = device_get_binding("CDC_ACM_0");
+    hw_uart_dev = device_get_binding("UART_1");
+    ret = usb_enable(NULL);
+    if (ret != 0) {
+        printk("Failed to enable USB\n");
+        return 0;
+    }
+
+    /* Check if devices are ready */
+    if (!device_is_ready(usb_uart_dev) || !device_is_ready(hw_uart_dev)) {
+        printk("Device not ready\n");
+        return 0;
+    }
+
+    uint32_t dtr = 0;
+    while (uart_line_ctrl_get(usb_uart_dev, UART_LINE_CTRL_DTR, &dtr) || !dtr) {
+        printk("Waiting for terminal connection...\n");
+        k_sleep(K_MSEC(500));
+    }
+
+    printk("Terminal connected!\n");
+    printk("USB and UART ready. Start sending data from Putty!\n");
+    printk("UART echo started\n");
+    uart_irq_callback_set(usb_uart_dev,isr_handler);
+    uart_irq_tx_enable(usb_uart_dev);
+    while (1) {
+        k_sleep(K_MSEC(1000));
+
+    }
+    return 0;
+}
+
+

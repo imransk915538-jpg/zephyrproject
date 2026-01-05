@@ -1,0 +1,4 @@
+&psgpio
+{
+   status="okay";
+};

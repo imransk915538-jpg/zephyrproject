@@ -1,0 +1,23 @@
+# Available runners configured by board.cmake.
+runners:
+- remoteproc
+
+# Default flash runner if --runner is not given.
+flash-runner: remoteproc
+
+# Common runner configuration values.
+config:
+  board_dir: /home/imran/zephyrproject/zephyr/boards/beagle/beagley_ai
+  # Build outputs:
+  elf_file: zephyr.elf
+  # Host tools:
+  gdb: /opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb
+  openocd: /opt/zephyr-sdk/sysroots/x86_64-pokysdk-linux/usr/bin/openocd
+  openocd_search:
+    - /opt/zephyr-sdk/sysroots/x86_64-pokysdk-linux/usr/share/openocd/scripts
+
+# Runner specific arguments
+args:
+  remoteproc:
+    - --remoteproc-dir
+    - /dev/remoteproc/j7-main-r5f0_0

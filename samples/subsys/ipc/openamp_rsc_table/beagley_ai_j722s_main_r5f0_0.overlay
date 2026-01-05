@@ -1,0 +1,18 @@
+/ {
+    chosen {
+        zephyr,ipc = &mbox0;
+        zephyr,ipc_shm = &ddr0;
+zephyr,sram = &ddr1;       /* assign large DDR region for main memory */
+    };
+
+    mbox0: mailbox0@29000000 {
+        compatible = "ti,omap-mailbox";
+        reg = <0x29000000 0x200>;
+        interrupt-parent = <&vim>;
+interrupts = <0 76 2 15>; /* <line, event_id, sense_type, priority> */
+
+        usr-id = <0>;
+        #mbox-cells = <1>;
+       status="okay";
+    };
+};
